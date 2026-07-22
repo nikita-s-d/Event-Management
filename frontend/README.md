@@ -1,4 +1,4 @@
-# Event-management Frontend
+# Event-Management Frontend
 
 A real-time Event Planning & Management Platform built with React and Vite.
 
